@@ -44,7 +44,7 @@
 
 main { max-width: 960px; }
 
-/* Tester gesucht */
+/* Kasten oben: jetzt bei Google Play (früher „Tester gesucht“) */
 .tester {
   margin-top: -24px; position: relative;
   border: 3px solid var(--akzent);
@@ -75,6 +75,15 @@ main { max-width: 960px; }
   padding: 8px 16px; border-radius: 12px;
 }
 .knopf:hover { filter: brightness(1.05); }
+.laden { display: flex; gap: 24px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.laden-text { flex: 1 1 320px; }
+.laden-text > p:first-child { font-size: 1.1rem; margin-top: 4px; }
+.knopf.gross { font-size: 1.15rem; padding: 12px 24px; border-radius: 14px; }
+.danke { color: var(--leise); margin: 14px 0 0; }
+.qr { margin: 0; text-align: center; }
+.qr img { display: block; width: 164px; height: 164px; border-radius: 12px; background: #fff; padding: 6px; box-shadow: 0 4px 14px rgba(30,40,110,.15); }
+.qr figcaption { color: var(--leise); font-size: .85rem; margin-top: 6px; }
+@media (max-width: 600px) { .qr { display: none; } }
 .hinweis { color: var(--leise); font-size: .95rem; margin-bottom: 4px; }
 
 .persoenlich { border-left: 6px solid var(--primaer); }
